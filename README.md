@@ -12,8 +12,8 @@ python calculadora.py
 
 - Suma
 - Resta
-- Multiplicacion
-- Division
+- Multiplicación
+- División
 
 ## Requisitos
 
